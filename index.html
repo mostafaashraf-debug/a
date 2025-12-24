@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مقاول بناء ملاحق - الرياض وجدة والشرقية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* إعدادات عامة */
+        :root {
+            --primary-color: #1a237e; /* أزرق داكن */
+            --secondary-color: #f57c00; /* برتقالي للتمييز */
+            --text-color: #333;
+            --bg-light: #f4f6f8;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            color: var(--text-color);
+            line-height: 1.6;
+            background-color: #fff;
+        }
+
+        a { text-decoration: none; }
+
+        /* الهيدر */
+        header {
+            background-color: #fff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            padding: 15px 5%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--primary-color);
+        }
+
+        .header-btn {
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .header-btn:hover { background-color: #e65100; }
+
+        /* القسم الرئيسي (Hero) */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(26, 35, 126, 0.8), rgba(26, 35, 126, 0.8)), url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+            margin-top: 60px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            border-radius: 50px;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(245, 124, 0, 0.4);
+            transition: transform 0.3s;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-5px);
+        }
+
+        /* المميزات */
+        .features {
+            padding: 80px 10%;
+            background-color: var(--bg-light);
+            text-align: center;
+        }
+
+        .section-title {
+            color: var(--primary-color);
+            font-size: 2rem;
+            margin-bottom: 50px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        /* المناطق */
+        .locations {
+            padding: 60px 10%;
+            text-align: center;
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        .locations h2 { margin-bottom: 20px; color: white; }
+        
+        .location-tags span {
+            display: inline-block;
+            background: rgba(255,255,255,0.1);
+            padding: 10px 20px;
+            margin: 5px;
+            border-radius: 20px;
+            border: 1px solid rgba(255,255,255,0.3);
+        }
+
+        /* الفوتر */
+        footer {
+            background-color: #111;
+            color: #aaa;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* زر الواتساب العائم */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25d366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+            z-index: 2000;
+        }
+
+        /* توافق الجوال */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .hero p { font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">مقاولات المملكة</div>
+        <a href="tel:0531890469" class="header-btn">اتصل الآن 📞</a>
+    </header>
+
+    <section class="hero">
+        <div>
+            <h1>متخصصون في بناء الملاحق والإضافات</h1>
+            <p>نحول رؤيتك إلى واقع بأعلى جودة وأفضل الأسعار في الرياض، جدة، والمنطقة الشرقية.</p>
+            <a href="tel:0531890469" class="cta-button">اطلب عرض سعر مجاني</a>
+            <br><br>
+            <p style="font-size: 0.9rem; opacity: 0.8;">عظم - تسليم مفتاح - ترميم</p>
+        </div>
+    </section>
+
+    <section class="features">
+        <h2 class="section-title">لماذا تختارنا؟</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <span class="feature-icon">⚡</span>
+                <h3>سرعة التنفيذ</h3>
+                <p>نلتزم بالجدول الزمني المحدد لضمان راحتك وعدم تعطيل مصالحك.</p>
+            </div>
+            <div class="feature-card">
+                <span class="feature-icon">💰</span>
+                <h3>أسعار تنافسية</h3>
+                <p>نقدم أفضل الأسعار في السوق مع الحفاظ على جودة المواد المستخدمة.</p>
+            </div>
+            <div class="feature-card">
+                <span class="feature-icon">🏗️</span>
+                <h3>جودة وإتقان</h3>
+                <p>إشراف هندسي وعمالة ماهرة تضمن لك بناءً قوياً وتشطيباً فاخراً.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="locations">
+        <h2 class="section-title">نخدمكم في المناطق التالية</h2>
+        <div class="location-tags">
+            <span>📍 الرياض</span>
+            <span>📍 جدة</span>
+            <span>📍 المنطقة الشرقية</span>
+            <span>📍 الدمام</span>
+            <span>📍 الخبر</span>
+        </div>
+    </section>
+
+    <footer>
+        <p>للتواصل المباشر: 0531890469</p>
+        <p>© 2024 جميع الحقوق محفوظة</p>
+    </footer>
+
+    <a href="https://wa.me/966531890469" class="whatsapp-float" target="_blank">
+        <svg style="width:30px;height:30px" viewBox="0 0 24 24">
+            <path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67Z" />
+        </svg>
+    </a>
+
+</body>
+</html>
